@@ -167,7 +167,7 @@
     {
         "fileName": "tower-hamlets",
         "councilName": "London Borough of Tower Hamlets",
-        "baseUrl": "http://democracy.towerhamlets.gov.uk/"
+        "baseUrl": "https://democracy.towerhamlets.gov.uk/"
     },
     {
         "fileName": "trafford",
